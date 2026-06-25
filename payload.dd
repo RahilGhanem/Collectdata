@@ -1,0 +1,54 @@
+
+REM Open Notepad
+DELAY 1000
+GUI r
+DELAY 1000
+STRING notepad
+ENTER
+DELAY 1500
+
+REM Display a bold-looking message using caps and spacing
+STRING YOU ARE HACKED !!!
+ENTER
+ENTER
+STRING YOUR SYSTEM HAS BEEN COMPROMISED
+ENTER
+ENTER
+STRING All your files are now under surveillance.
+ENTER
+STRING Personal data extraction in progress...
+ENTER
+STRING Network access points compromised.
+ENTER
+STRING System security breach: CRITICAL.
+ENTER
+ENTER
+STRING System will shutdown in 10 seconds...
+ENTER
+DELAY 3000
+
+REM Open Command Prompt
+GUI r
+DELAY 1000
+STRING cmd
+ENTER
+DELAY 1500
+
+REM Change CMD color to red and display shutdown message
+STRING color 4f
+ENTER
+DELAY 500
+STRING echo YOU ARE HACKED !!!
+ENTER
+DELAY 500
+STRING echo Personal data extraction in progress...
+ENTER
+DELAY 500
+STRING echo System will shutdown in 10 seconds...
+ENTER
+DELAY 1500
+
+REM Shutdown command
+STRING shutdown /s /t 10 /c "SECURITY BREACH DETECTED - SYSTEM SHUTDOWN INITIATED"
+ENTER
+
