@@ -94,10 +94,4 @@ See the included `payload.dd` for a more comprehensive example.
 
 This tool is intended for educational purposes and authorized testing only. Using keystroke injection tools without permission is illegal and unethical.
 
-## Team Members
 
-- Amira Roumili
-- Hadjer Bourdjiba
-- Imane Haddad
-- Rahil Ghanem
-- Meriem Ghorab
